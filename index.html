@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>❤️ Para Manuella ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+background:linear-gradient(180deg,#fff7fb,#ffe9f3,#fff7fb);
+
+overflow-x:hidden;
+
+color:#444;
+
+}
+
+section{
+
+padding:70px 20px;
+
+text-align:center;
+
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+position:relative;
+
+}
+
+.hero h1{
+
+font-family:'Great Vibes',cursive;
+
+font-size:75px;
+
+color:#ff4f8b;
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:20px;
+
+max-width:700px;
+
+line-height:35px;
+
+}
+
+.botao{
+
+margin-top:40px;
+
+display:inline-block;
+
+padding:18px 45px;
+
+background:#ff4f8b;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:50px;
+
+font-weight:bold;
+
+transition:.4s;
+
+box-shadow:0 10px 25px rgba(255,79,139,.3);
+
+}
+
+.botao:hover{
+
+transform:scale(1.08);
+
+}
+
+.titulo{
+
+font-size:40px;
+
+color:#ff4f8b;
+
+margin-bottom:35px;
+
+font-family:'Great Vibes';
+
+}
+
+#contador{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.caixa{
+
+width:120px;
+
+height:120px;
+
+background:white;
+
+border-radius:25px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+flex-direction:column;
+
+box-shadow:0 15px 30px rgba(0,0,0,.08);
+
+}
+
+.numero{
+
+font-size:38px;
+
+font-weight:bold;
+
+color:#ff4f8b;
+
+}
+
+.texto{
+
+font-size:14px;
+
+color:#777;
+
+}
+
+.galeria{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+max-width:1100px;
+
+margin:auto;
+
+}
+
+.galeria img{
+
+width:100%;
+
+height:320px;
+
+object-fit:cover;
+
+border-radius:25px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+transition:.4s;
+
+}
+
+.galeria img:hover{
+
+transform:scale(1.05);
+
+}
+
+.carta{
+
+max-width:900px;
+
+margin:auto;
+
+background:white;
+
+padding:45px;
+
+border-radius:30px;
+
+box-shadow:0 15px 30px rgba(0,0,0,.08);
+
+line-height:35px;
+
+font-size:19px;
+
+}
+
+.spotify{
+
+max-width:700px;
+
+margin:auto;
+
+}
+
+footer{
+
+padding:80px 20px;
+
+text-align:center;
+
+font-size:30px;
+
+font-family:'Great Vibes';
+
+color:#ff4f8b;
+
+}
+
+.heart{
+
+position:fixed;
+
+font-size:25px;
+
+pointer-events:none;
+
+animation:subir 5s linear forwards;
+
+}
+
+@keyframes subir{
+
+0%{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-900px);
+
+opacity:0;
+
+}
+
+}
+
+@media(max-width:700px){
+
+.hero h1{
+
+font-size:55px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<h1>Para Manuella ❤️</h1>
+
+<p>
+
+Desde o dia em que você entrou na minha vida,
+meus dias ficaram mais felizes.
+Você é meu lugar favorito, meu sorriso mais sincero
+e a melhor parte de todos os meus dias.
+
+</p>
+
+<a href="#dias" class="botao">
+
+Ver nossa história ❤️
+
+</a>
+
+</section><section id="dias">
+
+<h2 class="titulo">❤️ Nosso Tempo Juntos ❤️</h2>
+
+<div id="contador">
+
+<div class="caixa">
+<div class="numero" id="anos">0</div>
+<div class="texto">ANOS</div>
+</div>
+
+<div class="caixa">
+<div class="numero" id="meses">0</div>
+<div class="texto">MESES</div>
+</div>
+
+<div class="caixa">
+<div class="numero" id="dias2">0</div>
+<div class="texto">DIAS</div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">📸 Nossos Momentos</h2>
+
+<div class="galeria">
+
+<img src="foto1.jpg">
+
+<img src="foto2.jpg">
+
+<img src="foto3.jpg">
+
+<img src="foto4.jpg">
+
+<img src="foto5.jpg">
+
+</div>
+
+</section>
+
+<section>
+
+<div class="carta">
+
+<h2 class="titulo">💌 Para Você</h2>
+
+<p>
+
+Meu amor, Manuella...
+
+Nem sempre existem palavras suficientes para explicar o quanto você significa para mim.
+
+Obrigado por cada abraço, cada sorriso, cada conversa e por fazer parte da minha vida.
+
+Você transformou dias comuns em lembranças inesquecíveis.
+
+Quero continuar construindo nossa história, vivendo novos momentos e colecionando memórias ao seu lado.
+
+Que esse seja apenas o começo da nossa caminhada.
+
+Eu te amo infinitamente. ❤️
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="titulo">🎵 Nossa Música</h2>
+
+<div class="spotify">
+
+<iframe style="border-radius:20px"
+src="https://open.spotify.com/embed/track/480Wyk6WbGiFVNGFlZYrrS"
+width="100%"
+height="152"
+frameborder="0"
+allowfullscreen=""
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+loading="lazy"></iframe>
+
+</div>
+
+</section><section class="final">
+
+<h2 class="titulo">❤️ Para Sempre ❤️</h2>
+
+<p style="font-size:22px;max-width:800px;margin:auto;line-height:40px;">
+
+De todos os caminhos que a vida poderia me levar...
+
+O mais bonito foi aquele que me levou até você.
+
+Obrigado por existir.
+
+Obrigado por ser você.
+
+Eu escolho você hoje...
+
+Amanhã...
+
+E por toda a minha vida.
+
+❤️
+
+</p>
+
+<br><br>
+
+<button id="love" style="padding:18px 45px;border:none;border-radius:50px;background:#ff4f8b;color:white;font-size:20px;cursor:pointer;box-shadow:0 10px 25px rgba(255,79,139,.3);">
+
+EU TE AMO ❤️
+
+</button>
+
+</section>
+
+<footer>
+
+Feito com todo meu amor para você, Manuella ❤️
+
+</footer>
+
+<script>
+
+const inicio=new Date("2026-03-14T00:00:00");
+
+function atualizar(){
+
+const agora=new Date();
+
+let anos=agora.getFullYear()-inicio.getFullYear();
+
+let meses=agora.getMonth()-inicio.getMonth();
+
+let dias=agora.getDate()-inicio.getDate();
+
+if(dias<0){
+meses--;
+const ultimoDia=new Date(agora.getFullYear(),agora.getMonth(),0).getDate();
+dias+=ultimoDia;
+}
+
+if(meses<0){
+anos--;
+meses+=12;
+}
+
+document.getElementById("anos").textContent=anos;
+document.getElementById("meses").textContent=meses;
+document.getElementById("dias2").textContent=dias;
+
+}
+
+setInterval(atualizar,1000);
+
+atualizar();
+
+function coracao(){
+
+const h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="❤️";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.bottom="-30px";
+
+h.style.fontSize=(20+Math.random()*25)+"px";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+
+h.remove();
+
+},5000);
+
+}
+
+setInterval(coracao,500);
+
+document.getElementById("love").onclick=function(){
+
+for(let i=0;i<80;i++){
+
+setTimeout(coracao,i*80);
+
+}
+
+alert("Eu te amo infinitamente, Manuella! ❤️");
+
+}
+
+</script>
+
+</body>
+
+</html>
